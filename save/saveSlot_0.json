@@ -1,0 +1,21 @@
+{
+    "cameraBound": 1,
+    "selenaHp": 450.0,
+    "danielHp": 200.0,
+    "savePos": {
+        "x": 9452.0,
+        "y": 300.0,
+        "z": 0.0
+    },
+    "guideProgress": 1,
+    "memorycardCnt": 0,
+    "foundedPw": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "passwdGuide": 1,
+    "cardkeyGuide": 0,
+    "saveTime": "25-08-28 16:11:52"
+}
